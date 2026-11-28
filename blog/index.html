@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Brandon's Journal - ideas, projects, and things worth sharing." />
+    <title>Brandon's Journal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Brandon's Journal home">
+        <span class="brand-mark">BJ</span>
+        <span>Brandon's Journal</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a class="active" href="#latest">Journal</a>
+        <a href="#about">About</a>
+        <a href="editor.html">Write</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <p class="eyebrow">Personal journal</p>
+        <h1 id="hero-title">Ideas, projects,<br />and things worth <em>sharing.</em></h1>
+        <p class="hero-copy">A home for notes from my process, lessons learned along the way, and work I am building.</p>
+      </section>
+
+      <section class="latest" id="latest" aria-labelledby="latest-title">
+        <div class="section-heading">
+          <h2 id="latest-title">Latest entries</h2>
+          <label class="search">
+            <span class="sr-only">Search posts</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Zm0-2a5.5 5.5 0 1 0 0-11 5.5 5.5 0 0 0 0 11Zm5.8 1.7 4 4" /></svg>
+            <input id="search-input" type="search" placeholder="Search" />
+          </label>
+        </div>
+
+        <div class="post-grid" id="post-grid">
+          <article class="post-card featured" data-title="why i started this blog" data-category="personal">
+            <a class="post-link" href="post.html">
+              <div class="post-art art-one" role="img" aria-label="Abstract blue journal artwork">
+                <span class="art-label">01</span>
+              </div>
+              <div class="post-content">
+                <div class="post-meta"><span>Personal</span><time datetime="2026-11-28">November 28, 2026</time></div>
+                <h3>Why I Started This Blog</h3>
+                <p>What I hope to learn, share, and build by keeping a public record of the process.</p>
+                <span class="read-link">Read entry <span aria-hidden="true">→</span></span>
+              </div>
+            </a>
+          </article>
+
+          <article class="post-card" data-title="building in public" data-category="process">
+            <a class="post-link" href="post.html">
+              <div class="post-art art-two" role="img" aria-label="Abstract orange geometric artwork">
+                <span class="art-label">02</span>
+              </div>
+              <div class="post-content">
+                <div class="post-meta"><span>Process</span><time datetime="2026-11-20">November 20, 2026</time></div>
+                <h3>Building in Public</h3>
+                <p>Why unfinished work, honest progress, and small experiments are worth sharing.</p>
+                <span class="read-link">Read entry <span aria-hidden="true">→</span></span>
+              </div>
+            </a>
+          </article>
+
+          <article class="post-card" data-title="a better creative routine" data-category="thoughts">
+            <a class="post-link" href="post.html">
+              <div class="post-art art-three" role="img" aria-label="Abstract lavender circular artwork">
+                <span class="art-label">03</span>
+              </div>
+              <div class="post-content">
+                <div class="post-meta"><span>Thoughts</span><time datetime="2026-11-12">November 12, 2026</time></div>
+                <h3>A Better Creative Routine</h3>
+                <p>A few small systems that have made my practice more consistent and more enjoyable.</p>
+                <span class="read-link">Read entry <span aria-hidden="true">→</span></span>
+              </div>
+            </a>
+          </article>
+        </div>
+        <p class="empty-state" id="empty-state" hidden>No entries found.</p>
+      </section>
+
+      <section class="about" id="about">
+        <div>
+          <p class="eyebrow">About this journal</p>
+          <h2>Notes, experiments,<br />and work in progress.</h2>
+        </div>
+        <p>I’m Brandon. This is my corner of the internet for documenting what I’m learning and making. Expect practical lessons, creative notes, and occasional long thoughts.</p>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand footer-brand" href="index.html"><span class="brand-mark">BJ</span><span>Brandon's Journal</span></a>
+      <p>© 2026 Brandon's Journal</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

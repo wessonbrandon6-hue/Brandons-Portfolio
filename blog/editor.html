@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Write and manage entries for Brandon's Journal." />
+    <title>Write an entry - Brandon's Journal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Brandon's Journal home">
+        <span class="brand-mark">BJ</span>
+        <span>Brandon's Journal</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html#latest">Journal</a>
+        <a class="active" href="editor.html">Write</a>
+      </nav>
+    </header>
+
+    <main class="editor-main">
+      <section class="editor-intro">
+        <p class="eyebrow">Your writing desk</p>
+        <h1>Make a new entry.</h1>
+        <p>Posts are saved in this browser. Published entries show on this browser's blog; they aren't uploaded to a public website.</p>
+      </section>
+
+      <form class="editor-form" id="post-form">
+        <input id="post-id" type="hidden" />
+        <label>
+          <span>Title</span>
+          <input id="post-title" name="title" type="text" maxlength="120" placeholder="Give your post a title" required />
+        </label>
+        <label>
+          <span>Short introduction</span>
+          <textarea id="post-summary" name="summary" rows="2" maxlength="240" placeholder="A short preview for the home page" required></textarea>
+        </label>
+        <label>
+          <span>Post text</span>
+          <textarea id="post-content" name="content" rows="12" placeholder="Write your post here. Leave a blank line between paragraphs." required></textarea>
+        </label>
+        <label>
+          <span>Tags <small>Separate tags with commas</small></span>
+          <input id="post-tags" name="tags" type="text" maxlength="160" placeholder="personal, projects, notes" />
+        </label>
+        <label>
+          <span>Cover image <small>Optional · JPG, PNG, GIF, or WebP, up to 2 MB</small></span>
+          <input id="post-image" name="image" type="file" accept="image/jpeg,image/png,image/gif,image/webp" />
+        </label>
+        <label id="image-alt-field" hidden>
+          <span>Image description <small>Helps people using screen readers</small></span>
+          <input id="post-image-alt" name="imageAlt" type="text" maxlength="160" />
+        </label>
+        <img id="image-preview" class="image-preview" alt="" hidden />
+
+        <div class="editor-actions">
+          <button class="button button-secondary" type="button" id="save-draft">Save draft</button>
+          <button class="button" type="submit">Publish on this browser</button>
+          <button class="button button-quiet" type="button" id="cancel-edit" hidden>Cancel edit</button>
+        </div>
+        <p class="editor-message" id="editor-message" role="status" aria-live="polite"></p>
+      </form>
+
+      <section class="saved-entries" aria-labelledby="saved-title">
+        <div class="section-heading">
+          <h2 id="saved-title">Your saved entries</h2>
+        </div>
+        <div id="saved-list" class="saved-list"></div>
+        <p id="no-saved-posts" class="empty-state" hidden>No entries yet. Your drafts and published posts will show up here.</p>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand footer-brand" href="index.html"><span class="brand-mark">BJ</span><span>Brandon's Journal</span></a>
+      <p>© 2026 Brandon's Journal</p>
+    </footer>
+    <script src="editor.js"></script>
+  </body>
+</html>
